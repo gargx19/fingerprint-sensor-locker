@@ -9,7 +9,7 @@ const char* WIFI_SSID = "Iphone";
 const char* WIFI_PASS = "12345678";
 
 // ---------------- Telegram ----------------
-const char* BOT_TOKEN = "8574960675:AAEd9833z0W58NAXbxlfksMrdiirkzKvKzE";
+const char* BOT_TOKEN = "your token here";
 const int64_t ADMIN_CHAT_ID = 7437009900;
 const char* TG_HOST = "api.telegram.org";
 const int TG_PORT = 443;
